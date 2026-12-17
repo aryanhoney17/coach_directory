@@ -1,16 +1,97 @@
-# React + Vite
+# Coach Directory
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive React application that displays coach information fetched from an API. Users can search, sort, and view detailed information about individual coaches.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The project includes the following assignment requirements:
 
-## React Compiler
+- **API Integration:** Fetches coach data from the JSONPlaceholder API.
+- **Loading and Error Handling:** Displays a loading state while fetching data and an error message if the request fails.
+- **Coach Listing:** Displays coaches in a responsive card layout.
+- **Search:** Search coaches by name with case-insensitive, partial matching.
+- **Sorting:** Sort coaches by name (A–Z / Z–A) and city (A–Z / Z–A).
+- **Coach Details:** Click a coach card to view all available details in a modal.
+- **Modal Controls:** Close the details modal using the close button or by clicking outside it.
+- **Empty State:** Displays a message when no coaches match the search.
+- **Responsive Design:** Layout adapts to desktop, tablet, and mobile screens.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the Oxlint configuration
+- React
+- JavaScript
+- Vite
+- CSS
+- JSONPlaceholder REST API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Getting Started
+
+### Prerequisites
+
+Make sure you have installed:
+
+- [Node.js](https://nodejs.org/) (includes npm)
+- Git (optional, for cloning the repository)
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/aryanhoney17/coach_directory.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd coach_directory
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in your terminal (usually `http://localhost:5173/`) in your browser.
+
+## Available Commands
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the development server |
+| `npm run build` | Creates a production build |
+| `npm run lint` | Checks the code for linting issues |
+| `npm run preview` | Previews the production build |
+
+## API Used
+
+Coach information is fetched from:
+
+https://jsonplaceholder.typicode.com/users
+
+The API provides sample user data used to display coach profiles.
+
+## Project Structure
+
+```text
+coach_directory/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── CoachCard.jsx
+│   │   ├── CoachDetailsModal.jsx
+│   │   └── CoachList.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── package-lock.json
+└── README.md
+```
