@@ -1,0 +1,115 @@
+:root {
+  /* Nature-inspired light sage palette */
+  --bg: #f2f7f0;
+  --surface: #ffffff;
+
+  --primary: #78a985;
+  --primary-dark: #426b4b;
+  --soft-green: #dcebdd;
+  --soft-blue: #ddeaf5;
+  --soft-peach: #f9e8d9;
+
+  --text: #26372b;
+  --text-muted: #718075;
+  --text-h: #26372b;
+  --border: #dce6da;
+  --border-green: rgba(120, 169, 133, 0.55);
+
+  --shadow: 0 4px 16px rgba(66, 107, 75, 0.08);
+  --shadow-hover: 0 12px 28px rgba(66, 107, 75, 0.16);
+  --shadow-modal: 0 24px 60px rgba(38, 55, 43, 0.25);
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.1px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  color: var(--text);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(
+      circle at 10% 0%,
+      rgba(220, 235, 221, 0.75),
+      transparent 34%
+    ),
+    radial-gradient(
+      circle at 92% 100%,
+      rgba(221, 234, 245, 0.65),
+      transparent 32%
+    );
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+
+h1 {
+  margin: 8px 0 32px;
+  font-size: 46px;
+  line-height: 112%;
+  letter-spacing: -1.2px;
+}
+
+h1::after {
+  content: '';
+  display: block;
+  width: 64px;
+  height: 4px;
+  margin: 14px auto 0;
+  border-radius: 999px;
+  background: var(--primary);
+}
+
+h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  line-height: 122%;
+  letter-spacing: -0.3px;
+}
+
+p {
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    font-size: 16px;
+  }
+
+  h1 {
+    margin: 4px 0 26px;
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
